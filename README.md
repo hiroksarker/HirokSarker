@@ -125,6 +125,16 @@ AI is part of how I test, and AI products are part of what I test.
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
 
+## 📜 Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/CSM-Certified_ScrumMaster-009FDA?style=for-the-badge" alt="Certified ScrumMaster (CSM)" />
+  <img src="https://img.shields.io/badge/CSPO-Certified_Scrum_Product_Owner-F7941D?style=for-the-badge" alt="Certified Scrum Product Owner (CSPO)" />
+  <img src="https://img.shields.io/badge/CSD-Certified_Scrum_Developer-6CB33F?style=for-the-badge" alt="Certified Scrum Developer (CSD)" />
+</p>
+
+Certified by Scrum Alliance, so I can work a sprint from all three seats: keeping the process healthy, shaping the backlog, and building the increment.
+
 ## 📊 GitHub stats
 
 <div align="center">
