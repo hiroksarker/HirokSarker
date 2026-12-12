@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Hirok%20Sarker&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=QA%20%7C%20Test%20Automation%20%7C%20Performance%20%7C%20AI%20Testing&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hirok Sarker - QA, Test Automation, Performance and AI Testing" />
 
 <a href="https://github.com/hiroksarker">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Testing+software+until+it+earns+trust;Performance+Test+Engineer;Test+Automation+Engineer;AI-assisted+testing+and+AI+API+testing;DevOps+Practitioner+from+Bangladesh" alt="Tester, Performance Test Engineer, Automation Engineer, AI-assisted testing and DevOps Practitioner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Testing+software+until+it+earns+trust;Performance+Test+Engineer;Test+Automation+Engineer;Building+OrbitX+MDM;AI-assisted+testing+and+AI+API+testing;DevOps+Practitioner+from+Bangladesh" alt="Tester, Performance Test Engineer, Automation Engineer, AI-assisted testing and DevOps Practitioner" />
 </a>
 
 <p>
@@ -19,10 +19,38 @@
 I'm **Hirok**, a QA and test automation engineer from **Bangladesh 🇧🇩** with more than a decade in software quality. I've tested point-of-sale, fintech, blockchain and education platforms, and I care about software that stays fast under load, stable after every release, and tested by pipelines instead of by luck.
 
 - 🔭 **Working on** test automation, performance testing and release quality for POS and payment products
+- 🚀 **Building** [OrbitX MDM](#-currently-building-orbitx-mdm), my own mobile device management platform
 - 🧠 **Building with AI** every day: coding agents, browser agents and LLMs are part of my testing workflow
 - 🤝 **Open to collaborate** on QA, automation and AI testing projects
 - 💬 **Ask me about** Flutter and mobile automation, load testing, SQL data validation and AI in QA
 - 📫 **Reach me** by [email](mailto:hirok.sarker@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/hiroksarker/)
+
+## 🚀 Currently building: OrbitX MDM
+
+**OrbitX MDM** is a mobile device management platform I'm building under my own company, **OrbitX**. It gives a business one place to look after its device fleet instead of handling each device by hand.
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h3>📲 Enroll</h3>
+      Bring company devices under management quickly and consistently.
+    </td>
+    <td width="25%" valign="top">
+      <h3>📡 Monitor</h3>
+      See the status and health of every device from one console.
+    </td>
+    <td width="25%" valign="top">
+      <h3>🔐 Secure</h3>
+      Apply security policies and keep company data protected.
+    </td>
+    <td width="25%" valign="top">
+      <h3>🛠️ Manage</h3>
+      Push apps, settings and commands remotely, without touching the device.
+    </td>
+  </tr>
+</table>
+
+Years of testing POS terminals, handhelds and kiosks showed me how much a business depends on its devices staying locked down and up to date. OrbitX MDM is that lesson turned into a product, built with the same quality-first habits I test with.
 
 ## 🏆 Highlights
 
