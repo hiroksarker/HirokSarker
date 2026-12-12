@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Hirok%20Sarker&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Quality%20Assurance%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hirok Sarker - Software Quality Assurance Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Hirok%20Sarker&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=QA%20%7C%20Test%20Automation%20%7C%20Performance%20%7C%20AI%20Testing&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hirok Sarker - QA, Test Automation, Performance and AI Testing" />
 
 <a href="https://github.com/hiroksarker">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Testing+software+until+it+earns+trust;Performance+Test+Engineer;Test+Automation+Engineer;Exploring+AI-assisted+testing;DevOps+Practitioner+from+Bangladesh" alt="Tester, Performance Test Engineer, Automation Engineer, AI-assisted testing explorer and DevOps Practitioner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Testing+software+until+it+earns+trust;Performance+Test+Engineer;Test+Automation+Engineer;Building+OrbitX+MDM;AI-assisted+testing+and+AI+API+testing;DevOps+Practitioner+from+Bangladesh" alt="Tester, Performance Test Engineer, Automation Engineer, AI-assisted testing and DevOps Practitioner" />
 </a>
 
 <p>
@@ -16,14 +16,49 @@
 
 ## 👋 About me
 
-I'm **Hirok**, a Software Quality Assurance Engineer from **Bangladesh 🇧🇩**. I care about software that works the way people expect it to: fast under load, stable after every release, and tested by pipelines instead of by luck.
+I'm **Hirok**, a QA and test automation engineer from **Bangladesh 🇧🇩** with more than a decade in software quality. I've tested point-of-sale, fintech, blockchain and education platforms, and I care about software that stays fast under load, stable after every release, and tested by pipelines instead of by luck.
 
-- 🔭 **Working as** a Software Quality Assurance Engineer
-- 🌱 **Sharpening** test automation, BDD and performance testing
-- 🧠 **Exploring** how AI can make testing faster and smarter
-- 🤝 **Open to collaborate** on QA projects
-- 💬 **Ask me about** software testing, quality strategy and test processes
+- 🔭 **Working on** test automation, performance testing and release quality for POS and payment products
+- 🚀 **Building** [OrbitX MDM](#-currently-building-orbitx-mdm), my own mobile device management platform
+- 🧠 **Building with AI** every day: coding agents, browser agents and LLMs are part of my testing workflow
+- 🤝 **Open to collaborate** on QA, automation and AI testing projects
+- 💬 **Ask me about** Flutter and mobile automation, load testing, SQL data validation and AI in QA
 - 📫 **Reach me** by [email](mailto:hirok.sarker@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/hiroksarker/)
+
+## 🚀 Currently building: OrbitX MDM
+
+**OrbitX MDM** is a mobile device management platform I'm building under my own company, **OrbitX**. It gives a business one place to look after its device fleet instead of handling each device by hand.
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h3>📲 Enroll</h3>
+      Bring company devices under management quickly and consistently.
+    </td>
+    <td width="25%" valign="top">
+      <h3>📡 Monitor</h3>
+      See the status and health of every device from one console.
+    </td>
+    <td width="25%" valign="top">
+      <h3>🔐 Secure</h3>
+      Apply security policies and keep company data protected.
+    </td>
+    <td width="25%" valign="top">
+      <h3>🛠️ Manage</h3>
+      Push apps, settings and commands remotely, without touching the device.
+    </td>
+  </tr>
+</table>
+
+Years of testing POS terminals, handhelds and kiosks showed me how much a business depends on its devices staying locked down and up to date. OrbitX MDM is that lesson turned into a product, built with the same quality-first habits I test with.
+
+## 🏆 Highlights
+
+- 📱 Built an automation framework for a **Flutter-based Android POS app** (terminals, handhelds and kiosk mode) that had no test IDs or accessibility hooks
+- ⚡ Ran **JMeter** load and stress tests simulating up to **1 million concurrent users** on payment systems
+- 🏦 Led QA for systems serving **5+ million users**, including **PCI DSS** and **SOC 2** compliance work
+- ✅ Reached **80%+ automated coverage** on critical user paths and wired the suites into CI/CD
+- 👥 Mentor QA engineers on shift-left testing and automation
 
 ## 🎯 What I do
 
@@ -31,7 +66,7 @@ I'm **Hirok**, a Software Quality Assurance Engineer from **Bangladesh 🇧🇩*
   <tr>
     <td width="50%" valign="top">
       <h3>🧪 Software testing</h3>
-      Test planning, functional and regression testing, and clear bug reports that developers can act on.
+      Test strategy, functional and regression testing, and SQL-level data validation for orders, payments and reports.
     </td>
     <td width="50%" valign="top">
       <h3>⚡ Performance testing</h3>
@@ -41,7 +76,7 @@ I'm **Hirok**, a Software Quality Assurance Engineer from **Bangladesh 🇧🇩*
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 Test automation</h3>
-      Maintainable automated suites and BDD scenarios that keep regression fast and repeatable.
+      Web, API and mobile automation, including Flutter apps on real POS hardware and emulators.
     </td>
     <td width="50%" valign="top">
       <h3>🔁 DevOps</h3>
@@ -50,37 +85,45 @@ I'm **Hirok**, a Software Quality Assurance Engineer from **Bangladesh 🇧🇩*
   </tr>
 </table>
 
-## 🧠 AI in quality engineering
+## 🧠 AI in my QA work
 
-AI is changing how testing gets done, and I'm exploring where it helps and where it still needs a human tester.
+AI is part of how I test, and AI products are part of what I test.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>✍️ AI-assisted test design</h3>
-      Using LLMs to draft test cases, test data and edge cases from requirements, then reviewing them with a tester's eye.
+    <td width="50%" valign="top">
+      <h3>🛠️ AI-assisted automation</h3>
+      Building and maintaining automation frameworks with AI coding agents such as Claude Code, with every generated script reviewed like any other code.
     </td>
-    <td width="33%" valign="top">
-      <h3>🛠️ Smarter automation</h3>
-      AI coding assistants and agents for writing, debugging and maintaining automation scripts with less flakiness.
+    <td width="50%" valign="top">
+      <h3>🗺️ Agent-driven exploration</h3>
+      Using browser agents to walk through applications, map features and turn them into documentation and test coverage.
     </td>
-    <td width="33%" valign="top">
-      <h3>🔍 Testing AI features</h3>
-      Checking AI-powered products for accuracy, consistency and safe behavior, where the same input can give different outputs.
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Testing AI APIs</h3>
+      Evaluating LLM-backed features for semantic correctness, relevance, safety and consistency, where "expected equals actual" is not enough.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 QA for ML systems</h3>
+      Bringing a tester's view to MLOps: model drift, degraded accuracy, fairness and monitoring after release.
     </td>
   </tr>
 </table>
 
-<!--
 ## 🛠️ Toolbox
 
-Keep only the tools you actually use, then remove the comment markers around this section.
-Icon names: https://skillicons.dev
-
 <p>
-  <img src="https://skillicons.dev/icons?i=selenium,cypress,postman,java,python,js,git,github,githubactions,jenkins,docker,linux&perline=12" alt="Tools" />
+  <img src="https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="Apache JMeter" />
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium" />
+  <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Flutter_apps-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter apps" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
--->
 
 ## 📊 GitHub stats
 
@@ -104,7 +147,7 @@ Icon names: https://skillicons.dev
 
 ## 🤝 Let's work together
 
-Have a QA, automation or performance testing project in mind? I'd be glad to hear about it.
+Have a QA, automation, performance or AI testing project in mind? I'd be glad to hear about it.
 
 <p>
   <a href="https://www.linkedin.com/in/hiroksarker/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
