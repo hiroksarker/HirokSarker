@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Hirok%20Sarker&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Quality%20Assurance%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hirok Sarker - Software Quality Assurance Engineer" />
 
 <a href="https://github.com/hiroksarker">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Testing+software+until+it+earns+trust;Performance+Test+Engineer;Test+Automation+Engineer;DevOps+Practitioner+from+Bangladesh" alt="Tester, Performance Test Engineer, Automation Engineer and DevOps Practitioner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Testing+software+until+it+earns+trust;Performance+Test+Engineer;Test+Automation+Engineer;Exploring+AI-assisted+testing;DevOps+Practitioner+from+Bangladesh" alt="Tester, Performance Test Engineer, Automation Engineer, AI-assisted testing explorer and DevOps Practitioner" />
 </a>
 
 <p>
@@ -20,6 +20,7 @@ I'm **Hirok**, a Software Quality Assurance Engineer from **Bangladesh 🇧🇩*
 
 - 🔭 **Working as** a Software Quality Assurance Engineer
 - 🌱 **Sharpening** test automation, BDD and performance testing
+- 🧠 **Exploring** how AI can make testing faster and smarter
 - 🤝 **Open to collaborate** on QA projects
 - 💬 **Ask me about** software testing, quality strategy and test processes
 - 📫 **Reach me** by [email](mailto:hirok.sarker@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/hiroksarker/)
@@ -45,6 +46,27 @@ I'm **Hirok**, a Software Quality Assurance Engineer from **Bangladesh 🇧🇩*
     <td width="50%" valign="top">
       <h3>🔁 DevOps</h3>
       Tests wired into CI/CD so every change gets checked on its way to production.
+    </td>
+  </tr>
+</table>
+
+## 🧠 AI in quality engineering
+
+AI is changing how testing gets done, and I'm exploring where it helps and where it still needs a human tester.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>✍️ AI-assisted test design</h3>
+      Using LLMs to draft test cases, test data and edge cases from requirements, then reviewing them with a tester's eye.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛠️ Smarter automation</h3>
+      AI coding assistants and agents for writing, debugging and maintaining automation scripts with less flakiness.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔍 Testing AI features</h3>
+      Checking AI-powered products for accuracy, consistency and safe behavior, where the same input can give different outputs.
     </td>
   </tr>
 </table>
